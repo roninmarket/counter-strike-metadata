@@ -1,0 +1,23 @@
+{
+  "name": "Lt. Commander Ricksaw | NSWC SEAL",
+  "description": "",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fh7lk6nz6XRk-fO8YaVjNPndVz-Ul74hsbNoHi21kUly6mrQzNagcijBPQEnCsciTOdY4Rm6m4XvN_SiuVLIl2LQXw",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Agent"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "CT Agent"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Lt. Commander Ricksaw"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}

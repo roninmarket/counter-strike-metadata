@@ -1,0 +1,23 @@
+{
+  "name": "Ambush Sticker Capsule",
+  "description": "",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bjn_lDkShjjoYbh_ilk7P2jZbFjKeSKMTXAk7pJs-B5XDy_kFN14mXVz4r4JHuXOAAoXJR2E7UIt0HqwdTuYuKw5gLYjYNAxCn7hi1O8G81tG_FJxt9",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Container"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Sticker Capsule"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Ambush"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}

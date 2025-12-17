@@ -1,0 +1,23 @@
+{
+  "name": "2020 RMR Legends",
+  "description": "",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bjn_lDkShjjoYbh_ilk_f-8OvQ_cM-fC2CVz-pl_uQxSy-2xRty5DiDmIugcSjBZ1RxXpdwQbML4Bnrx4fkY-Oz7wDZ3YpbjXKpyrC4iuY",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Container"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Sticker Capsule"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "2020 RMR Legends"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Budapest 2025 Dust II Souvenir Package",
+  "description": "",
+  "image": "https://community.fastly.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yenmC4QQlptK76UvmVRjOnIPkr3IJus2-eqtgL8-XC1iU1P1i4q8_HH-wkExx4Tndy9_4eX-QOgEnCpYiR7RZ5BHulN3vZezi5QCN2osX02yg2TQeOBRN/330x192?allow_animated=1",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Container"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Souvenir Package"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Budapest 2025 Dust II"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}

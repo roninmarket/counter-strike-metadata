@@ -1,0 +1,23 @@
+{
+  "name": "Charm | Chicken Lil'",
+  "description": "",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGI6zwki4Uf_a0IWsPGiE7Fhy-I764RbsQiL8l4Xz9Cxc4_ugY5tuKPmQBWKej7p1suBqSi_iwU9wt2vcnN34JX6XOgdzX5N1QbQCsxm5wNHnZr-35FbAy9USbxYiw0U",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Charm"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Keychain"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Chicken Lil'"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}

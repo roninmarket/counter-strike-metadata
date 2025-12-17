@@ -1,0 +1,23 @@
+{
+  "name": "Antwerp 2022 Legends Sticker Capsule",
+  "description": "",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bjn_lDkShjjoYbh_ilk7vy6f6F_MKLDXDWvzetxte9tXGe3lB9w5DjSy4uveC7BbQRzApIlFrQLsxDrkIbjP7jn5VHZiYIXnyWskGoXuce4Ls9p",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Container"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Sticker Capsule"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Antwerp 2022 Legends"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}

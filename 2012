@@ -1,0 +1,23 @@
+{
+  "name": "Paris 2023 Anubis Souvenir Package",
+  "description": "",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bjk60vuUk-hzMXf7TBU4v2RbKFSIf6GDG6Dj-t047Q_GXrrwBlz5W2Bnt6scHvCblAhDpUkTOEDuhO4m4LiZe3i5gTAy9USL1dHC6A",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Container"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Souvenir Package"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Paris 2023 Anubis"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}

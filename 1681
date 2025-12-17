@@ -1,0 +1,23 @@
+{
+  "name": "Budapest 2025 Contenders Autograph Capsule",
+  "description": "",
+  "image": "https://community.fastly.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yenmC4QQlptK76UvmVRjOjYLp_ile_c2-aadmH_KGCjXAk7tJt_NmWjmMlhIppziLnorrMmXFaFN1X8cjR-4C5BHqkN20Yuy05APWjo9FxSj3hyxBuik4su8KV6Ig5OSJ2AOxiV5w/330x192?allow_animated=1",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Container"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Sticker Capsule"
+    },
+    {
+      "trait_type": "Finish",
+      "value": "Budapest 2025 Contenders"
+    },
+    {
+      "trait_type": "Exterior",
+      "value": "N/A"
+    }
+  ]
+}
